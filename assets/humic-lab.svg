@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 640" role="img" aria-label="Procesamiento de lignito y sustancias húmicas">
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0f2fe" stop-opacity=".55"/><stop offset="1" stop-color="#0f172a" stop-opacity=".05"/></linearGradient>
+    <linearGradient id="soil" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#78350f"/><stop offset="1" stop-color="#1c120b"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="980" height="640" rx="40" fill="#07120e"/>
+  <g transform="translate(150 120)">
+    <path d="M115 0 H265 V50 L222 176 V370 C222 428 156 428 156 370 V176 L115 50Z" fill="url(#glass)" stroke="#d9f99d" stroke-opacity=".38" stroke-width="5"/>
+    <path d="M156 228 H222 V370 C222 428 156 428 156 370Z" fill="#b45309" opacity=".82"/>
+    <circle cx="179" cy="260" r="9" fill="#fde68a" opacity=".8"/><circle cx="206" cy="322" r="6" fill="#fcd34d" opacity=".9"/><circle cx="185" cy="385" r="11" fill="#fef3c7" opacity=".7"/>
+  </g>
+  <g transform="translate(540 160)">
+    <ellipse cx="150" cy="304" rx="180" ry="55" fill="#000" opacity=".25"/>
+    <path d="M0 254 C70 196 210 196 310 251 L274 376 C186 418 80 397 28 366Z" fill="url(#soil)" stroke="#ca8a04" stroke-opacity=".28" stroke-width="5"/>
+    <g stroke="#84cc16" stroke-width="9" stroke-linecap="round" fill="none" filter="url(#glow)">
+      <path d="M88 246 C86 187 116 149 148 119"/><path d="M159 230 C162 168 204 130 246 100"/><path d="M217 252 C228 203 266 179 302 158"/>
+      <path d="M148 119 C108 119 84 99 64 66"/><path d="M148 119 C184 108 207 81 225 48"/><path d="M246 100 C285 93 315 67 337 31"/>
+    </g>
+  </g>
+  <g font-family="Inter, Arial, sans-serif" font-weight="900" fill="#f7fee7">
+    <text x="70" y="86" font-size="34">Más que combustible</text>
+    <text x="73" y="128" font-size="18" fill="#bef264" letter-spacing="2">SUSTANCIAS HÚMICAS · SUELO · RETENCIÓN DE HUMEDAD</text>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680" role="img" aria-label="Capas geológicas y formación del lignito">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#183b3d"/><stop offset="1" stop-color="#0d1517"/></linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#135e61"/><stop offset="1" stop-color="#2d7a68"/></linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+  <rect width="1000" height="680" rx="42" fill="#071015"/>
+  <rect width="1000" height="250" rx="42" fill="url(#sky)"/>
+  <ellipse cx="245" cy="164" rx="190" ry="40" fill="#7dd3fc" opacity=".13" filter="url(#soft)"/>
+  <path d="M0 242 C180 197 320 287 498 236 C687 181 808 241 1000 210 L1000 305 L0 305Z" fill="url(#water)" opacity=".82"/>
+  <g stroke="#fbbf24" stroke-width="10" stroke-linecap="round" opacity=".8">
+    <path d="M138 235 C132 184 153 151 171 121"/><path d="M180 236 C170 177 190 139 214 106"/><path d="M225 240 C218 191 238 159 264 126"/>
+    <path d="M137 185 C97 164 75 128 65 91"/><path d="M178 168 C144 132 137 98 146 62"/><path d="M223 190 C267 158 286 127 294 89"/>
+  </g>
+  <path d="M0 303 C184 333 326 267 505 302 C682 337 824 282 1000 309 L1000 400 L0 400Z" fill="#8b5e34"/>
+  <path d="M0 395 C184 430 339 364 520 404 C703 445 827 394 1000 421 L1000 515 L0 515Z" fill="#533322"/>
+  <path d="M0 512 C150 548 314 499 494 532 C682 566 823 520 1000 548 L1000 680 L0 680Z" fill="#20140e"/>
+  <path d="M0 558 C178 586 333 547 510 577 C682 606 820 568 1000 594 L1000 680 L0 680Z" fill="#0d0806"/>
+  <g opacity=".75" fill="none" stroke-linecap="round">
+    <path d="M140 371 C285 334 445 385 600 352 C724 325 840 337 940 371" stroke="#d39a58" stroke-width="6"/>
+    <path d="M110 467 C280 426 410 491 590 450 C720 419 825 445 931 469" stroke="#9c6740" stroke-width="6"/>
+    <path d="M160 589 C305 563 420 608 590 580 C742 555 830 582 928 605" stroke="#f6b86b" stroke-width="5" opacity=".35"/>
+  </g>
+  <g font-family="Inter, Arial, sans-serif" font-weight="800" fill="#fff7ed">
+    <text x="58" y="68" font-size="25">1. Materia vegetal</text>
+    <text x="58" y="446" font-size="25">2. Enterramiento</text>
+    <text x="58" y="612" font-size="25">3. Presión + tiempo → lignito</text>
+  </g>
+</svg>

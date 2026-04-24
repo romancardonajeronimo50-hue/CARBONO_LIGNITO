@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 640" role="img" aria-label="Uso energético del lignito en generación eléctrica">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14100d"/><stop offset="1" stop-color="#111827"/></linearGradient>
+    <linearGradient id="fire" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#7c2d12"/><stop offset=".55" stop-color="#fb923c"/><stop offset="1" stop-color="#fef3c7"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="980" height="640" rx="40" fill="url(#bg)"/>
+  <g opacity=".22" stroke="#f59e0b" stroke-width="2"><path d="M0 504 H980"/><path d="M0 420 H980"/><path d="M0 336 H980"/><path d="M0 252 H980"/></g>
+  <g transform="translate(80 340)">
+    <path d="M0 126 H830" stroke="#94a3b8" stroke-width="8" stroke-linecap="round"/>
+    <path d="M73 112 H250 L289 0 H130Z" fill="#2a211d" stroke="#dbb27a" stroke-opacity=".28" stroke-width="4"/>
+    <path d="M147 112 H226 L246 34 H171Z" fill="#3b2a20"/>
+    <path d="M155 83 C170 35 205 47 218 5 C240 47 236 77 217 104 C197 134 168 125 155 83Z" fill="url(#fire)" filter="url(#glow)"/>
+    <path d="M390 124 V-85 H536 V124Z" fill="#1f2937" stroke="#94a3b8" stroke-opacity=".3" stroke-width="5"/>
+    <path d="M427 -85 V-190 H501 V-85" fill="#374151" stroke="#94a3b8" stroke-opacity=".35" stroke-width="5"/>
+    <path d="M438 -196 C414 -256 452 -305 493 -306 C543 -307 567 -249 535 -197" fill="#e5e7eb" opacity=".16"/>
+    <path d="M644 124 L702 -115 L760 124Z" fill="#1f2937" stroke="#94a3b8" stroke-opacity=".35" stroke-width="5"/>
+    <path d="M612 -34 H791 M636 -94 H766 M660 -150 H742" stroke="#94a3b8" stroke-width="6" opacity=".5"/>
+    <path d="M702 -115 V-216" stroke="#fbbf24" stroke-width="7" stroke-linecap="round"/>
+    <path d="M702 -215 C771 -184 814 -136 834 -68" stroke="#fde68a" stroke-width="4" fill="none" opacity=".74"/>
+    <path d="M702 -215 C638 -181 594 -129 576 -57" stroke="#fde68a" stroke-width="4" fill="none" opacity=".74"/>
+  </g>
+  <g font-family="Inter, Arial, sans-serif" font-weight="900" fill="#fff7ed">
+    <text x="70" y="82" font-size="34">Calor → vapor → electricidad</text>
+    <text x="73" y="123" font-size="18" fill="#fed7aa" letter-spacing="2">USO PRINCIPAL: ENERGÍA Y PROCESOS TÉRMICOS</text>
+  </g>
+</svg>

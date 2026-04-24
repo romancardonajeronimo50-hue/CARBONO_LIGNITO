@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" role="img" aria-label="Escala de carbonificación desde turba hasta antracita">
+  <defs>
+    <linearGradient id="track" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#765331"/><stop offset=".22" stop-color="#9a6330"/><stop offset=".46" stop-color="#2b211b"/><stop offset=".72" stop-color="#111827"/><stop offset="1" stop-color="#020617"/>
+    </linearGradient>
+    <radialGradient id="focus" cx="50%" cy="50%" r="60%">
+      <stop offset="0" stop-color="#ffd08a" stop-opacity=".74"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+    <marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#b9c0cf" opacity=".7"/></marker>
+  </defs>
+  <rect width="1000" height="640" rx="40" fill="#080b12"/>
+  <path d="M105 340 C236 215 364 424 499 315 C617 219 735 379 890 261" stroke="url(#track)" stroke-width="72" stroke-linecap="round" fill="none"/>
+  <path d="M105 340 C236 215 364 424 499 315 C617 219 735 379 890 261" stroke="#f9d18a" stroke-width="2" stroke-linecap="round" stroke-dasharray="10 18" fill="none" opacity=".72"/>
+  <g font-family="Inter, Arial, sans-serif" font-weight="800" text-anchor="middle">
+    <g transform="translate(116 348)"><circle r="46" fill="#5d422b"/><text y="6" fill="#fef3c7" font-size="22">Turba</text></g>
+    <g transform="translate(315 292)"><circle r="62" fill="#925f34" stroke="#ffd08a" stroke-width="5"/><circle r="102" fill="url(#focus)" filter="url(#blur)"/><text y="-7" fill="#fff7ed" font-size="25">Lignito</text><text y="24" fill="#fed7aa" font-size="14" letter-spacing="2">CARBÓN PARDO</text></g>
+    <g transform="translate(515 319)"><circle r="50" fill="#2f2a25"/><text y="-2" fill="#e5e7eb" font-size="18">Sub-</text><text y="21" fill="#e5e7eb" font-size="18">bit.</text></g>
+    <g transform="translate(712 338)"><circle r="45" fill="#14171d"/><text y="6" fill="#dbeafe" font-size="20">Hulla</text></g>
+    <g transform="translate(884 263)"><circle r="44" fill="#030712" stroke="#c7d2fe" stroke-opacity=".3"/><text y="6" fill="#f8fafc" font-size="17">Antracita</text></g>
+  </g>
+  <g font-family="Inter, Arial, sans-serif" fill="#b9c0cf" font-size="18" font-weight="600">
+    <text x="96" y="560">Menos carbonificación</text><text x="730" y="560">Más carbonificación</text>
+    <path d="M300 553 H700" stroke="#b9c0cf" stroke-width="2" marker-end="url(#m)" opacity=".5"/>
+  </g>
+</svg>

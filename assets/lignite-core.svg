@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Fragmento de lignito con brillo mineral">
+  <defs>
+    <radialGradient id="halo" cx="50%" cy="45%" r="65%">
+      <stop offset="0" stop-color="#f5b66f" stop-opacity=".52"/>
+      <stop offset=".42" stop-color="#8b4c24" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#02040a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="coal" x1="12%" y1="6%" x2="90%" y2="94%">
+      <stop offset="0" stop-color="#7a4b27"/>
+      <stop offset=".18" stop-color="#3b2317"/>
+      <stop offset=".42" stop-color="#15100e"/>
+      <stop offset=".7" stop-color="#4d2e1a"/>
+      <stop offset="1" stop-color="#0b0706"/>
+    </linearGradient>
+    <linearGradient id="ridge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#efc18c" stop-opacity=".9"/>
+      <stop offset=".5" stop-color="#7a4723" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#120b08" stop-opacity=".15"/>
+    </linearGradient>
+    <filter id="grain" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency=".82" numOctaves="4" seed="11"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 .22"/>
+      </feComponentTransfer>
+      <feBlend mode="overlay" in2="SourceGraphic"/>
+    </filter>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="900" height="700" fill="url(#halo)"/>
+  <g filter="url(#grain)">
+    <path d="M158 487 C116 424 125 315 198 237 C275 155 421 107 553 141 C679 173 774 264 779 376 C783 492 693 580 566 610 C421 643 237 607 158 487Z" fill="url(#coal)" stroke="#c78a54" stroke-opacity=".28" stroke-width="5"/>
+    <path d="M210 263 C344 221 505 226 682 311" stroke="url(#ridge)" stroke-width="18" stroke-linecap="round" fill="none" opacity=".72"/>
+    <path d="M181 351 C312 312 480 320 732 431" stroke="url(#ridge)" stroke-width="11" stroke-linecap="round" fill="none" opacity=".48"/>
+    <path d="M229 445 C354 414 494 432 655 522" stroke="url(#ridge)" stroke-width="14" stroke-linecap="round" fill="none" opacity=".56"/>
+    <path d="M322 162 C309 293 334 459 408 594" stroke="#1f110b" stroke-width="30" stroke-linecap="round" opacity=".27"/>
+    <path d="M540 154 C513 306 535 451 617 583" stroke="#e1a66f" stroke-width="7" stroke-linecap="round" opacity=".35"/>
+    <path d="M340 210 C382 199 408 204 434 223" stroke="#ffd6a3" stroke-width="8" stroke-linecap="round" opacity=".38" filter="url(#glow)"/>
+    <path d="M493 362 C548 342 601 350 665 384" stroke="#ffd6a3" stroke-width="9" stroke-linecap="round" opacity=".32" filter="url(#glow)"/>
+    <path d="M274 517 C321 497 366 505 410 529" stroke="#ffc37d" stroke-width="6" stroke-linecap="round" opacity=".28" filter="url(#glow)"/>
+  </g>
+  <g opacity=".7">
+    <circle cx="166" cy="180" r="4" fill="#ffdfaf"/>
+    <circle cx="715" cy="170" r="3" fill="#ffbd6c"/>
+    <circle cx="758" cy="560" r="3.5" fill="#ffdfaf"/>
+    <circle cx="126" cy="543" r="2.5" fill="#ffbd6c"/>
+  </g>
+</svg>

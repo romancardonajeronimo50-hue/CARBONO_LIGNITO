@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 640" role="img" aria-label="Impacto ambiental asociado al lignito">
+  <defs>
+    <radialGradient id="earth" cx="42%" cy="38%" r="58%"><stop offset="0" stop-color="#60a5fa"/><stop offset=".45" stop-color="#2563eb"/><stop offset="1" stop-color="#0f172a"/></radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="16"/></filter>
+    <linearGradient id="smoke" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#1f2937"/><stop offset="1" stop-color="#cbd5e1" stop-opacity=".25"/></linearGradient>
+  </defs>
+  <rect width="980" height="640" rx="40" fill="#080b12"/>
+  <circle cx="485" cy="325" r="185" fill="url(#earth)"/>
+  <path d="M371 255 C422 203 475 229 506 192 C531 219 525 257 575 276 C545 318 487 292 461 337 C431 305 392 310 371 255Z" fill="#22c55e" opacity=".72"/>
+  <path d="M512 402 C554 353 621 380 649 335 C693 397 629 462 554 459 C514 457 489 437 512 402Z" fill="#84cc16" opacity=".64"/>
+  <circle cx="485" cy="325" r="230" fill="#f97316" opacity=".12" filter="url(#blur)"/>
+  <g transform="translate(96 326)">
+    <rect x="0" y="86" width="270" height="90" rx="18" fill="#1f2937"/>
+    <rect x="48" y="8" width="55" height="170" fill="#374151"/><rect x="142" y="-24" width="55" height="200" fill="#374151"/>
+    <path d="M65 0 C38 -53 78 -84 111 -104 C143 -63 127 -27 95 4Z" fill="url(#smoke)" opacity=".45"/>
+    <path d="M159 -34 C118 -94 178 -129 222 -160 C258 -91 231 -50 190 -21Z" fill="url(#smoke)" opacity=".55"/>
+    <circle cx="232" cy="120" r="8" fill="#fb923c"/><circle cx="42" cy="137" r="6" fill="#fbbf24"/>
+  </g>
+  <g transform="translate(692 384)" fill="none" stroke-linecap="round" stroke-width="9">
+    <path d="M25 136 C94 48 157 31 235 22" stroke="#f97316" opacity=".85"/>
+    <path d="M25 136 C111 111 171 104 246 121" stroke="#facc15" opacity=".72"/>
+    <path d="M25 136 C74 170 139 190 224 199" stroke="#ef4444" opacity=".65"/>
+  </g>
+  <g font-family="Inter, Arial, sans-serif" font-weight="900" fill="#fff7ed">
+    <text x="62" y="82" font-size="34">Energía con costo ambiental</text>
+    <text x="65" y="124" font-size="18" fill="#fed7aa" letter-spacing="2">ALTA HUMEDAD · BAJO RENDIMIENTO · MÁS EMISIONES POR ENERGÍA ÚTIL</text>
+  </g>
+</svg>

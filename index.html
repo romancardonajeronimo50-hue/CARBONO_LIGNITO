@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Presentación interactiva sobre carbono lignito: origen, propiedades, usos e impacto ambiental." />
+  <title>Carbono Lignito</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Orbitron:wght@500;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-theme="0">
+  <div class="bg-scene" aria-hidden="true">
+    <div class="mist mist-a"></div>
+    <div class="mist mist-b"></div>
+    <div class="mist mist-c"></div>
+    <div class="coal-dust dust-a"></div>
+    <div class="coal-dust dust-b"></div>
+    <div class="grid-vault"></div>
+    <div class="vignette"></div>
+  </div>
+
+  <div class="warp" id="warp" aria-hidden="true">
+    <div class="warp__flash"></div>
+    <div class="warp__ring warp__ring--a"></div>
+    <div class="warp__ring warp__ring--b"></div>
+    <div class="warp__ring warp__ring--c"></div>
+    <div class="warp__core"></div>
+    <div class="warp__streaks"></div>
+  </div>
+
+  <button class="facts-toggle" id="factsToggle" type="button">FICHA RÁPIDA</button>
+
+  <header class="hud" aria-label="Estado de presentación">
+    <div class="slide-counter" id="slideCounter">01 / 07</div>
+  </header>
+
+  <aside class="rail-nav" aria-label="Navegación por diapositivas">
+    <button class="rail-nav__dot is-active" data-go-to="0" aria-label="Ir a diapositiva 1"></button>
+    <button class="rail-nav__dot" data-go-to="1" aria-label="Ir a diapositiva 2"></button>
+    <button class="rail-nav__dot" data-go-to="2" aria-label="Ir a diapositiva 3"></button>
+    <button class="rail-nav__dot" data-go-to="3" aria-label="Ir a diapositiva 4"></button>
+    <button class="rail-nav__dot" data-go-to="4" aria-label="Ir a diapositiva 5"></button>
+    <button class="rail-nav__dot" data-go-to="5" aria-label="Ir a diapositiva 6"></button>
+    <button class="rail-nav__dot" data-go-to="6" aria-label="Ir a diapositiva 7"></button>
+  </aside>
+
+  <main class="deck" id="deck">
+    <section class="slide is-active slide--hero" data-index="0">
+      <div class="slide__frame hero-layout">
+        <div class="hero-copy glass-card hero-card">
+          <p class="eyebrow">Combustible fósil · Carbón de bajo rango</p>
+          <h1 class="hero-title"><span>CARBONO</span><span>LIGNITO</span></h1>
+          <button class="note-chip note-chip--hero" type="button">carbón pardo · alta humedad · baja carbonificación</button>
+          <p class="hero-foot">Una etapa temprana del carbón mineral: conserva rasgos vegetales, tiene menor poder energético y exige lectura ambiental crítica.</p>
+        </div>
+
+        <figure class="hero-mineral glass-card" aria-label="Fragmento visual de lignito">
+          <img src="assets/lignite-core.svg" alt="Fragmento de lignito con textura parda y vetas minerales" />
+          <figcaption>Textura parda, frágil y con apariencia leñosa.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="slide slide--rank" data-index="1">
+      <div class="slide__frame split-layout split-layout--rank">
+        <figure class="visual-shell glass-card media-frame media-contain">
+          <img src="assets/coal-rank.svg" alt="Escala de carbonificación donde el lignito está entre la turba y el carbón subbituminoso" />
+        </figure>
+
+        <div class="text-shell glass-card">
+          <h2>Ubicación en la escala del carbón</h2>
+          <button class="note-chip note-chip--orbit" type="button">entre turba y subbituminoso</button>
+          <p class="micro-copy">El lignito aparece cuando la turba avanza en carbonificación, pero todavía no alcanza la madurez de la hulla o la antracita.</p>
+          <div class="micro-pills micro-pills--column">
+            <span>rango bajo</span>
+            <span>color pardo a negro</span>
+            <span>estructura leñosa o fibrosa</span>
+            <span>menos energía por masa útil</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide slide--formation" data-index="2">
+      <div class="slide__frame corridor-layout">
+        <div class="text-shell glass-card">
+          <h2>Cómo se forma</h2>
+          <button class="note-chip note-chip--ember" type="button">materia vegetal + presión + tiempo</button>
+          <p class="micro-copy">Nace de restos vegetales acumulados en ambientes pantanosos. Al quedar enterrados, la presión y el tiempo los transforman en una roca orgánica combustible.</p>
+          <div class="timeline-mini" aria-label="Secuencia de formación">
+            <div><strong>1</strong><span>vegetación acumulada</span></div>
+            <div><strong>2</strong><span>turba comprimida</span></div>
+            <div><strong>3</strong><span>carbón pardo</span></div>
+          </div>
+        </div>
+
+        <figure class="visual-shell glass-card media-frame media-contain">
+          <img src="assets/formation-layers.svg" alt="Capas geológicas que explican la formación del lignito" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="slide slide--properties" data-index="3">
+      <div class="slide__frame stack-layout">
+        <div class="title-bar glass-strip">
+          <h2>Propiedades clave</h2>
+          <button class="note-chip note-chip--acid" type="button">la humedad define su rendimiento</button>
+        </div>
+
+        <div class="property-grid">
+          <article class="property-card glass-card">
+            <div class="property-icon">H₂O</div>
+            <h3>Alta humedad</h3>
+            <p>Su agua interna reduce el calor útil y complica transporte, secado y combustión.</p>
+          </article>
+          <article class="property-card glass-card">
+            <div class="property-icon">C</div>
+            <h3>Menor carbono fijo</h3>
+            <p>Está menos carbonificado que carbones de mayor rango; por eso libera menos energía por unidad.</p>
+          </article>
+          <article class="property-card glass-card">
+            <div class="property-icon">↯</div>
+            <h3>Bajo poder calorífico</h3>
+            <p>Para obtener la misma energía puede requerir más material que otros carbones.</p>
+          </article>
+          <article class="property-card glass-card">
+            <div class="property-icon">▧</div>
+            <h3>Textura frágil</h3>
+            <p>Puede ser desmenuzable y conservar marcas de madera, hojas o materia vegetal.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide slide--uses" data-index="4">
+      <div class="slide__frame split-layout split-layout--uses">
+        <figure class="visual-shell glass-card media-frame media-contain">
+          <img src="assets/power-use.svg" alt="Central térmica y transmisión eléctrica como uso del lignito" />
+        </figure>
+
+        <div class="text-shell glass-card">
+          <h2>Para qué se usa</h2>
+          <button class="note-chip note-chip--toxic" type="button">energía térmica y generación eléctrica</button>
+          <p class="micro-copy">Su uso principal es producir calor, vapor y electricidad, especialmente cerca de los yacimientos porque transportarlo puede ser menos eficiente.</p>
+          <div class="micro-pills">
+            <span>centrales térmicas</span>
+            <span>vapor industrial</span>
+            <span>calor de proceso</span>
+            <span>aprovechamiento local</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide slide--impact" data-index="5">
+      <div class="slide__frame stack-layout">
+        <div class="title-bar glass-strip">
+          <h2>Impacto ambiental</h2>
+          <button class="note-chip note-chip--violet" type="button">no basta con que arda: importa cuánto contamina por energía útil</button>
+        </div>
+
+        <div class="impact-layout">
+          <article class="impact-card glass-card">
+            <h3>Emisiones</h3>
+            <p>Al tener menor rendimiento, puede emitir más CO₂ por unidad de electricidad producida.</p>
+          </article>
+          <figure class="impact-visual glass-card media-frame media-contain">
+            <img src="assets/impact.svg" alt="Representación visual de emisiones e impacto ambiental" />
+          </figure>
+          <article class="impact-card glass-card">
+            <h3>Residuos y territorio</h3>
+            <p>La combustión puede generar cenizas y contaminantes; la extracción modifica suelos, aguas y paisaje.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide slide--closing" data-index="6">
+      <div class="slide__frame split-layout split-layout--closing">
+        <div class="text-shell glass-card closing-card">
+          <h2>Idea final</h2>
+          <button class="note-chip note-chip--ice" type="button">útil como energía, limitado por rendimiento e impacto</button>
+          <p class="micro-copy">El carbono lignito se entiende mejor como una fase joven del carbón: fácil de reconocer por su aspecto pardo y vegetal, pero problemático por su humedad, bajo poder calorífico y carga ambiental.</p>
+          <div class="micro-pills micro-pills--tight">
+            <span>origen vegetal</span>
+            <span>rango bajo</span>
+            <span>energía térmica</span>
+            <span>impacto alto</span>
+          </div>
+        </div>
+
+        <figure class="visual-shell glass-card media-frame media-contain closing-lab">
+          <img src="assets/humic-lab.svg" alt="Uso alternativo del lignito en sustancias húmicas y suelo" />
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <div class="bottom-nav">
+    <button class="nav-orb nav-orb--prev" id="prevButton" aria-label="Anterior"><span></span></button>
+    <div class="controls-pill">FLECHAS · BOTONES · RUEDA · DESLIZAR</div>
+    <button class="nav-orb nav-orb--next" id="nextButton" aria-label="Siguiente"><span></span></button>
+  </div>
+
+  <div class="facts-modal" id="factsModal" aria-hidden="true">
+    <div class="facts-modal__backdrop" data-close-modal></div>
+    <div class="facts-modal__panel" role="dialog" aria-modal="true" aria-labelledby="factsTitle">
+      <div class="facts-modal__header">
+        <div>
+          <h2 id="factsTitle">Ficha rápida: carbono lignito</h2>
+          <p class="facts-modal__intro">Resumen listo para exposición, repaso o defensa oral.</p>
+        </div>
+        <button class="facts-modal__close" id="factsClose" type="button" aria-label="Cerrar">✕</button>
+      </div>
+
+      <div class="facts-grid">
+        <article><strong>Definición</strong><span>Carbón mineral pardo, blando y de bajo rango.</span></article>
+        <article><strong>Origen</strong><span>Turba comprimida por enterramiento, presión y tiempo.</span></article>
+        <article><strong>Rasgo visual</strong><span>Textura leñosa, fibrosa o desmenuzable.</span></article>
+        <article><strong>Limitación</strong><span>Alta humedad y menor poder calorífico.</span></article>
+        <article><strong>Uso principal</strong><span>Producción de calor, vapor y electricidad.</span></article>
+        <article><strong>Riesgo</strong><span>Mayor carga ambiental por energía útil generada.</span></article>
+      </div>
+
+      <section class="source-box" aria-label="Fuentes consultadas">
+        <h3>Fuentes de referencia</h3>
+        <ul>
+          <li><a href="https://www.eia.gov/energyexplained/coal/" target="_blank" rel="noopener noreferrer">U.S. Energy Information Administration: Coal explained</a></li>
+          <li><a href="https://www.usgs.gov/faqs/what-are-types-coal" target="_blank" rel="noopener noreferrer">U.S. Geological Survey: tipos de carbón</a></li>
+          <li><a href="https://energia.jcyl.es/web/es/biblioteca/tipos-carbon.html" target="_blank" rel="noopener noreferrer">Junta de Castilla y León: tipos de carbón</a></li>
+          <li><a href="https://www.umadivulga.uma.es/museo-virtual/mineralogia/lignito/" target="_blank" rel="noopener noreferrer">UMA Divulga: lignito</a></li>
+          <li><a href="https://www.britannica.com/science/lignite" target="_blank" rel="noopener noreferrer">Encyclopaedia Britannica: lignite</a></li>
+        </ul>
+      </section>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
